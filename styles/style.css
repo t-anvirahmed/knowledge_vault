@@ -148,3 +148,33 @@ nav {
 .notes-card-text {
   color: #627382;
 }
+
+/* solution section */
+.solution-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-top: 80px;
+}
+
+.solution-content > h3,
+.solution-content > p {
+  text-align: left;
+}
+
+.solution-list-container {
+  margin-top: 40px;
+}
+
+.solution-list {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 0.25;
+}
+
+.solution-list-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #001931;
+}
