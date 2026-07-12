@@ -36,6 +36,7 @@
 .section-subheading {
   color: #627382;
   margin-top: 16px;
+  line-height: 1.8;
 }
 
 .section-heading,
@@ -177,4 +178,52 @@ nav {
   font-size: 1rem;
   font-weight: 500;
   color: #001931;
+}
+
+/* ready to think section */
+.ready-to-think-container {
+  text-align: center;
+  background-color: #f7f6f2;
+  margin-top: 80px;
+  padding: 80px 40px;
+}
+
+.ready-to-think-container > button {
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+/* footer */
+footer {
+  background: #001931;
+  margin-top: 80px;
+}
+
+.footer-container {
+  padding: 120px;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-socials > a {
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.footer-container > p {
+  font-size: 0.75rem;
+  color: #f7f6f2;
+  font-weight: 200;
+  text-align: center;
+  margin-top: 30px;
 }
